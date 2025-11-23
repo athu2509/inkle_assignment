@@ -50,9 +50,13 @@ Then deploy to:
 - Azure Container Instances
 - DigitalOcean App Platform
 
-## Environment Variables (if needed)
+## Environment Variables
 
-The application currently doesn't require any API keys. All APIs used are public.
+You **MUST** set the following environment variable in your deployment dashboard:
+
+- `GROQ_API_KEY`: Your Groq API key (get one from [console.groq.com](https://console.groq.com))
+
+Without this key, the AI features will fail (though the app will fallback to regex).
 
 ## Health Check Endpoint
 
