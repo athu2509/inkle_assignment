@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>✈️ Travel Assistant</h1>
+        <p class="subtitle">How can I help you plan your journey?</p>
+
+        <div class="input-group">
+            <input type="text" id="placeInput"
+                placeholder="e.g., What's the weather in Paris? or Show me places in Tokyo"
+                onkeypress="handleKeyPress(event)">
+            <button onclick="planTrip">Search</button>
+        </div>
+
+        <div id="loading" class="hidden">Searching... ✈️</div>
+
+        <div id="result" class="hidden">
+            <pre id="resultText"></pre>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
